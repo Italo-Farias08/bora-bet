@@ -184,8 +184,6 @@ body {
   box-shadow: 0 0 0 3px var(--gold-dim);
 }
 input[disabled], select[disabled] { opacity: .4; }
-
-/* Buttons — estilo "ficha de cassino": sólido, borda dupla fina */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -209,7 +207,6 @@ input[disabled], select[disabled] { opacity: .4; }
 .btn:hover  { filter: brightness(1.06); }
 .btn:active { transform: scale(.98); }
 .btn:disabled { opacity: .4; cursor: not-allowed; box-shadow: none; }
-
 .btn.ghost {
   background: transparent;
   color: var(--text);
@@ -217,13 +214,11 @@ input[disabled], select[disabled] { opacity: .4; }
   box-shadow: none;
 }
 .btn.ghost:hover { border-color: var(--subtle); filter: none; }
-
 .btn.violet-btn {
   background: linear-gradient(160deg, var(--burgundy-br), var(--burgundy));
   color: #fff;
   box-shadow: 0 1px 0 rgba(255,255,255,.18) inset, 0 6px 14px rgba(0,0,0,.35);
 }
-
 .btn.cashout {
   background: linear-gradient(160deg, var(--burgundy-br), var(--burgundy));
   color: #fff;
